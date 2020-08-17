@@ -27,6 +27,7 @@ Here are some of the XIV Launcher plugins, along with a quick view of the plugin
 | [Pixel Perfect](#pixel-perfect) | Adds an indicator of your hitbox. | Haplo064 |
 | [Simple Counter](#simple-counter) | Simple counter with Mob-specific automation to increment a counter on kill (not instant) | Dark |
 | [SlideCast](#slidecast) | Adds an indicator of when it's safe to move while casting | Haplo064 |
+| [SoundSetter](#soundsetter) | A Dalamud plugin that allows volume control from anywhere, including gpose and cutscenes. | kaeashiiro |
 | [Teleporter](#teleporter) | Chat Commands for teleporting to Aetherytes. /tp or /tpt for help | Pohky |
 | [Title Edit](#title-edit) | This plugin allows for the title screen to be changed to any expac's title screen. | attick |
 | [VoidList](#voidlist) | Completely removes chosen players from your game. | Haplo064 |
@@ -117,6 +118,13 @@ Adds an indicator of your hitbox.
 You can open the settings with `/pp`
 
 ![Pixel Perfect settings](https://puu.sh/GilfT.png)
+
+### SoundSetter
+A Dalamud plugin that allows volume control from anywhere, including gpose and cutscenes.
+
+You can open the settings with `/soundsetterconfig` or `/ssconfig`
+
+![SoundSetter config](https://puu.sh/Gj1Fo.png)
 
 ### Teleporter
 Chat Commands for teleporting to Aetherytes. /tp or /tpt for help
